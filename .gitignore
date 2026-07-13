@@ -1,0 +1,5 @@
+*.zip
+section-screenshots/
+neypier-international-site/
+.DS_Store
+Thumbs.db
